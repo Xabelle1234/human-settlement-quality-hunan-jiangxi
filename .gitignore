@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+results/*
+!results/.gitkeep
+data/full_*
+data/raw_*
